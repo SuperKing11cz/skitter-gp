@@ -1,0 +1,17 @@
+{
+  "name": "skitter-gp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/sim.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/baloo-2": "^5.2.0",
+    "@fontsource/lilita-one": "^5.2.0",
+    "esbuild": "^0.28.2",
+    "peerjs": "^1.5.5",
+    "playwright-core": "^1.60.0",
+    "three": "^0.188.0"
+  }
+}
